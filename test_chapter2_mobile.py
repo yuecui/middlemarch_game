@@ -1,0 +1,13 @@
+"""Exercise v0.4 completed-route migration and Chapter II mobile touch entry."""
+from pathlib import Path
+import json
+from playwright.sync_api import sync_playwright, expect
+BASE=Path(__file__).resolve().parent
+old=json.loads((BASE/'chapter1.json').read_text());D=old['roles'][0]['id'];C=old['roles'][1]['id']
+read=[b['id'] for s in old['scenes'] for b in s['beats'] if C in b['visibleTo']];known=list(dict.fromkeys(i for s in old['scenes'] for b in s['beats'] if C in b['visibleTo'] for i in b['unlock']))
+fixture={'version':1,'active':C,'protectedRole':None,'routes':{C:{'scene':4,'beat':0,'mode':'complete','known':known,'read':read,'pos':{'x':269,'y':135},'area':'room','complete':True}},'global':known,'archive':0}
+with sync_playwright() as p:
+ b=p.chromium.launch(executable_path='/usr/bin/chromium',headless=True,args=['--no-sandbox']);page=b.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True);errs=[];page.on('pageerror',lambda e:errs.append(str(e)))
+ page.evaluate('(s)=>{let m=new Map([["middlemarch-demo-ch1-v1",JSON.stringify(s)]]);Object.defineProperty(window,"localStorage",{configurable:true,value:{getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v))}})}',fixture);page.set_content((BASE/'index.html').read_text());page.locator('.role').nth(1).tap();expect(page.locator('#completeTitle')).to_have_text('Chapter I');expect(page.locator('#nextChapter')).to_be_visible();page.locator('#nextChapter').tap();expect(page.locator('#titleHeading')).to_have_text('Chapter II');page.locator('#titleContinue').tap();expect(page.locator('#chapterLabel')).to_contain_text('CHAPTER 2');assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
+ box=page.locator('#world').bounding_box();page.touchscreen.tap(box['x']+192/384*box['width'],box['y']+181/240*box['height']);expect(page.locator('#interact')).to_be_enabled(timeout=12000);page.locator('#interact').tap();expect(page.locator('#speaker')).to_have_text('Mr. Brooke');page.locator('#next').tap();page.locator('#next').tap();page.screenshot(path=str(BASE/'mobile-dinner.png'));page.locator('#next').tap();page.locator('#journalBtn').tap();expect(page.locator('#modal')).to_be_visible();page.get_by_role('button',name='History',exact=True).tap();expect(page.locator('[data-entry="c2-davy"]')).to_be_visible();assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');page.locator('#closeModal').tap();page.locator('#menuBtn').tap();expect(page.locator('.role').nth(0)).to_be_disabled();assert not errs,errs;b.close()
+ print('PASS: simulated legacy completed-save migration; mobile Chapter II tap-to-walk, dinner dialogue, History discovery, menu protection, no overflow or JS errors')

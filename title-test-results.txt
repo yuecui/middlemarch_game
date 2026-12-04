@@ -1,0 +1,1 @@
+PASS: cover, Book/Chapter cards, keyboard/touch dismissal, input isolation, pending-card reload, no repeated titles, legacy migration, Chapter II, automatic milestone, independent roles, mobile layout, no JS errors

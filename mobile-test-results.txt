@@ -1,0 +1,1 @@
+PASS: simulated legacy completed-save migration; mobile Chapter II tap-to-walk, dinner dialogue, History discovery, menu protection, no overflow or JS errors

@@ -1,0 +1,5 @@
+PASS: outdoor travel and return, preserved progress, storage restore, audio opt-in + scene + duck + mute
+PASS: Chapter I legacy features, both character routes, 19/43 discoveries and checkpoint restore
+PASS: Chapter II dinner, drawing-room, tea, 67 quotations, both roles, safe chapter transition, preserved locks across restore, exclusive perspectives, gated archive, 43/43 and deduplication, no browser errors
+PASS: mobile layout has no horizontal overflow
+PASS: emulated mobile touch: tap-to-walk, interact, journal, return to menu, protected route

@@ -1,0 +1,1167 @@
+{
+  "version": 1,
+  "chapter": 1,
+  "book": "Book I · Miss Brooke",
+  "title": "Middlemarch: A Web of Lives",
+  "source": {
+    "edition": "George Eliot, Middlemarch (1878 Cabinet Edition; 1871–72)",
+    "credit": "George Eliot Archive, edited by Beverley Park Rilett",
+    "license": "CC BY-NC-SA 4.0",
+    "sha256": "acef1ea468527d78c8d8fbcb8491dbefeda2ac45230753857f65a2ee161b61aa"
+  },
+  "roles": [
+    {
+      "id": "spk-dorothea-brooke",
+      "name": "Dorothea Brooke"
+    },
+    {
+      "id": "spk-celia-brooke",
+      "name": "Celia Brooke"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "opening",
+      "trigger": "start",
+      "beats": [
+        {
+          "id": "home",
+          "kind": "narration",
+          "speaker": null,
+          "text": "It was hardly a year since they had come to live at Tipton Grange with their uncle, a man nearly sixty, of acquiescent temper, miscellaneous opinions, and uncertain vote.",
+          "source": "chapter1 · paragraph 2",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "grange"
+          ]
+        },
+        {
+          "id": "intro",
+          "kind": "narration",
+          "speaker": null,
+          "text": "Early in the day Dorothea had returned from the infant school which she had set going in the village, and was taking her usual place in the pretty sitting-room which divided the bedrooms of the sisters, bent on finishing a plan for some buildings (a kind of work which she delighted in),",
+          "source": "chapter1 · paragraph 10",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "school"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conversation",
+      "trigger": "sister",
+      "beats": [
+        {
+          "id": "q00004",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Dorothea, dear, if you don't mind—if you are not very busy—suppose we looked at mamma's jewels to-day, and divided them? It is exactly six months to-day since uncle gave them to you, and you have not looked at them yet.”",
+          "source": "chapter1 · q00004",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "celia",
+            "dorothea",
+            "mother"
+          ],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00005",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“What a wonderful little almanac you are, Celia! Is it six calendar or six lunar months?”",
+          "source": "chapter1 · q00005",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00006",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“It is the last day of September now, and it was the first of April when uncle gave them to you. You know, he said that he had forgotten them till then. I believe you have never thought of them since you locked them up in the cabinet here.”",
+          "source": "chapter1 · q00006",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "uncle"
+          ],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00007",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Well, dear, we should never wear them, you know.”",
+          "source": "chapter1 · q00007",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00008",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“I think, dear, we are wanting in respect to mamma's memory, to put them by and take no notice of them. And,”",
+          "source": "chapter1 · q00008",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "same-paragraph",
+            "cert": "0.91",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00009",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“necklaces are quite usual now; and Madame Poincon, who was stricter in some things even than you are, used to wear ornaments. And Christians generally—surely there are women in heaven now who wore jewels.”",
+          "source": "chapter1 · q00009",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "poincon"
+          ],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "before-name-verb",
+            "cert": "0.96",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00010",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“You would like to wear them?”",
+          "source": "chapter1 · q00010",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00011",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Of course, then, let us have them out. Why did you not tell me before? But the keys, the keys!”",
+          "source": "chapter1 · q00011",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "same-paragraph",
+            "cert": "0.91",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00012",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“They are here,”",
+          "source": "chapter1 · q00012",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00013",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Pray open the large drawer of the cabinet and get out the jewel-box.”",
+          "source": "chapter1 · q00013",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "jewels",
+      "trigger": "cabinet",
+      "beats": [
+        {
+          "id": "open-box",
+          "kind": "narration",
+          "speaker": null,
+          "text": "The casket was soon open before them, and the various jewels spread out, making a bright parterre on the table.",
+          "source": "chapter1 · paragraph 20",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "jewels"
+          ]
+        },
+        {
+          "id": "q00014",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“There, Celia! you can wear that with your Indian muslin. But this cross you must wear with your dark dresses.”",
+          "source": "chapter1 · q00014",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00015",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“O Dodo, you must keep the cross yourself.”",
+          "source": "chapter1 · q00015",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00016",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“No, no, dear, no,”",
+          "source": "chapter1 · q00016",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00017",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Yes, indeed you must; it would suit you—in your black dress, now,”",
+          "source": "chapter1 · q00017",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00018",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“You might wear that.”",
+          "source": "chapter1 · q00018",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00019",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Not for the world, not for the world. A cross is the last thing I would wear as a trinket.”",
+          "source": "chapter1 · q00019",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "neighbor-continuation",
+            "cert": "0.78",
+            "corrected": true
+          }
+        },
+        {
+          "id": "q00020",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Then you will think it wicked in me to wear it,”",
+          "source": "chapter1 · q00020",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00021",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“No, dear, no,”",
+          "source": "chapter1 · q00021",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00022",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Souls have complexions too: what will suit one will not suit another.”",
+          "source": "chapter1 · q00022",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "sisters"
+          ],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00023",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“But you might like to keep it for mamma's sake.”",
+          "source": "chapter1 · q00023",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00024",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“No, I have other things of mamma's—her sandal-wood box which I am so fond of—plenty of things. In fact, they are all yours, dear. We need discuss them no longer. There—take away your property.”",
+          "source": "chapter1 · q00024",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00025",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“But how can I wear ornaments if you, who are the elder sister, will never wear them?”",
+          "source": "chapter1 · q00025",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00026",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Nay, Celia, that is too much to ask, that I should wear trinkets to keep you in countenance. If I were to put on such a necklace as that, I should feel as if I had been pirouetting. The world would go round with me, and I should not know how to walk.”",
+          "source": "chapter1 · q00026",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00027",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“It would be a little tight for your neck; something to lie down and hang would suit you better,”",
+          "source": "chapter1 · q00027",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "sunlight",
+          "kind": "narration",
+          "speaker": null,
+          "text": "She was opening some ring-boxes, which disclosed a fine emerald with diamonds, and just then the sun passing beyond a cloud sent a bright gleam over the table.",
+          "source": "chapter1 · paragraph 33",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00028",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“How very beautiful these gems are!”",
+          "source": "chapter1 · q00028",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00029",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“It is strange how deeply colors seem to penetrate one, like scent. I suppose that is the reason why gems are used as spiritual emblems in the Revelation of St. John. They look like fragments of heaven. I think that emerald is more beautiful than any of them.”",
+          "source": "chapter1 · q00029",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "same-paragraph",
+            "cert": "0.91",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00030",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“And there is a bracelet to match it,”",
+          "source": "chapter1 · q00030",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00031",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“We did not notice this at first.”",
+          "source": "chapter1 · q00031",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00032",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“They are lovely,”",
+          "source": "chapter1 · q00032",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "d-thought",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "All the while her thought was trying to justify her delight in the colors by merging them in her mystic religious joy.",
+          "source": "chapter1 · paragraph 36",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00033",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“You would like those, Dorothea,”",
+          "source": "chapter1 · q00033",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00034",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“You must keep that ring and bracelet—if nothing else. But see, these agates are very pretty and quiet.”",
+          "source": "chapter1 · q00034",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-name-verb",
+            "cert": "0.96",
+            "corrected": true
+          }
+        },
+        {
+          "id": "q00035",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Yes! I will keep these—this ring and bracelet,”",
+          "source": "chapter1 · q00035",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "emeralds"
+          ],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00036",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Yet what miserable men find such things, and work at them, and sell them!”",
+          "source": "chapter1 · q00036",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-name-verb",
+            "cert": "0.96",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00037",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Yes, dear, I will keep these,”",
+          "source": "chapter1 · q00037",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00038",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“But take all the rest away, and the casket.”",
+          "source": "chapter1 · q00038",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "d-gems",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "She thought of often having them by her, to feed her eye at these little fountains of pure color.",
+          "source": "chapter1 · paragraph 40",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00039",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Shall you wear them in company?”",
+          "source": "chapter1 · q00039",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00040",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Perhaps,”",
+          "source": "chapter1 · q00040",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00041",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“I cannot tell to what level I may sink.”",
+          "source": "chapter1 · q00041",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "reflection",
+      "trigger": "plans",
+      "beats": [
+        {
+          "id": "d-after",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "Dorothea too was unhappy, as she went on with her plan-drawing, questioning the purity of her own feeling and speech in the scene which had ended with that little explosion.",
+          "source": "chapter1 · paragraph 44",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [
+            "d-reflection"
+          ]
+        },
+        {
+          "id": "c-after",
+          "kind": "thought",
+          "speaker": "spk-celia-brooke",
+          "text": "Celia's consciousness told her that she had not been at all in the wrong: it was quite natural and justifiable that she should have asked that question, and she repeated to herself that Dorothea was inconsistent: either she should have taken her full share of the jewels, or, after what she had said, she should have renounced them altogether.",
+          "source": "chapter1 · paragraph 45",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00042",
+          "kind": "thought",
+          "speaker": "spk-celia-brooke",
+          "text": "“I am sure—at least, I trust,”",
+          "source": "chapter1 · q00042",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00043",
+          "kind": "thought",
+          "speaker": "spk-celia-brooke",
+          "text": "“that the wearing of a necklace will not interfere with my prayers. And I do not see that I should be bound by Dorothea's opinions now we are going into society, though of course she herself ought to be bound by them. But Dorothea is not always consistent.”",
+          "source": "chapter1 · q00043",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c-reflection"
+          ],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "tapestry",
+          "kind": "narration",
+          "speaker": null,
+          "text": "Thus Celia, mutely bending over her tapestry, until she heard her sister calling her.",
+          "source": "chapter1 · paragraph 47",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00044",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Here, Kitty, come and look at my plan; I shall think I am a great architect, if I have not got incompatible stairs and fireplaces.”",
+          "source": "chapter1 · q00044",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "reconciliation",
+          "kind": "narration",
+          "speaker": null,
+          "text": "As Celia bent over the paper, Dorothea put her cheek against her sister's arm caressingly.",
+          "source": "chapter1 · paragraph 49",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "reconcile"
+          ]
+        }
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "id": "archive-ancestry",
+      "kind": "narration",
+      "speaker": null,
+      "text": "The pride of being ladies had something to do with it: the Brooke connections, though not exactly aristocratic, were unquestionably “good:” if you inquired backward for a generation or two, you would not find any yard-measuring or parcel-tying forefathers—anything lower than an admiral or a clergyman; and there was even an ancestor discernible as a Puritan gentleman who served under Cromwell, but afterwards conformed, and managed to come out of all political troubles as the proprietor of a respectable family estate.",
+      "source": "chapter1 · paragraph 1",
+      "visibleTo": [
+        "spk-dorothea-brooke",
+        "spk-celia-brooke"
+      ],
+      "unlock": [
+        "ancestor",
+        "cromwell"
+      ]
+    },
+    {
+      "id": "archive-schooling",
+      "kind": "narration",
+      "speaker": null,
+      "text": "With all this, she, the elder of the sisters, was not yet twenty, and they had both been educated, since they were about twelve years old and had lost their parents, on plans at once narrow and promiscuous, first in an English family and afterwards in a Swiss family at Lausanne, their bachelor uncle and guardian trying in this way to remedy the disadvantages of their orphaned condition.",
+      "source": "chapter1 · paragraph 1",
+      "visibleTo": [
+        "spk-dorothea-brooke",
+        "spk-celia-brooke"
+      ],
+      "unlock": [
+        "schooling",
+        "lausanne"
+      ]
+    },
+    {
+      "id": "archive-inheritance",
+      "kind": "narration",
+      "speaker": null,
+      "text": "She was regarded as an heiress; for not only had the sisters seven hundred a-year each from their parents, but if Dorothea married and had a son, that son would inherit Mr. Brooke's estate, presumably worth about three thousand a-year—a rental which seemed wealth to provincial families, still discussing Mr. Peel's late conduct on the Catholic question, innocent of future gold-fields, and of that gorgeous plutocracy which has so nobly exalted the necessities of genteel life.",
+      "source": "chapter1 · paragraph 3",
+      "visibleTo": [
+        "spk-dorothea-brooke",
+        "spk-celia-brooke"
+      ],
+      "unlock": [
+        "income",
+        "catholic"
+      ]
+    }
+  ],
+  "collection": {
+    "dorothea": {
+      "id": "dorothea",
+      "category": "Characters",
+      "title": "Dorothea Brooke",
+      "scope": "character",
+      "evidence": {
+        "text": "“Dorothea, dear, if you don't mind—if you are not very busy—suppose we looked at mamma's jewels to-day, and divided them? It is exactly six months to-day since uncle gave them to you, and you have not looked at them yet.”",
+        "source": "chapter1 · q00004"
+      }
+    },
+    "celia": {
+      "id": "celia",
+      "category": "Characters",
+      "title": "Celia Brooke",
+      "scope": "character",
+      "evidence": {
+        "text": "“Dorothea, dear, if you don't mind—if you are not very busy—suppose we looked at mamma's jewels to-day, and divided them? It is exactly six months to-day since uncle gave them to you, and you have not looked at them yet.”",
+        "source": "chapter1 · q00004"
+      }
+    },
+    "uncle": {
+      "id": "uncle",
+      "category": "Characters",
+      "title": "Mr. Brooke — family guardian",
+      "scope": "character",
+      "evidence": {
+        "text": "“It is the last day of September now, and it was the first of April when uncle gave them to you. You know, he said that he had forgotten them till then. I believe you have never thought of them since you locked them up in the cabinet here.”",
+        "source": "chapter1 · q00006"
+      }
+    },
+    "poincon": {
+      "id": "poincon",
+      "category": "Characters",
+      "title": "Madame Poincon — mentioned",
+      "scope": "character",
+      "evidence": {
+        "text": "“necklaces are quite usual now; and Madame Poincon, who was stricter in some things even than you are, used to wear ornaments. And Christians generally—surely there are women in heaven now who wore jewels.”",
+        "source": "chapter1 · q00009"
+      }
+    },
+    "grange": {
+      "id": "grange",
+      "category": "Places",
+      "title": "Tipton Grange · fictional setting",
+      "scope": "character",
+      "evidence": {
+        "text": "It was hardly a year since they had come to live at Tipton Grange with their uncle, a man nearly sixty, of acquiescent temper, miscellaneous opinions, and uncertain vote.",
+        "source": "chapter1 · paragraph 2"
+      }
+    },
+    "school": {
+      "id": "school",
+      "category": "Backstories",
+      "title": "The village infant school",
+      "scope": "character",
+      "evidence": {
+        "text": "Early in the day Dorothea had returned from the infant school which she had set going in the village,",
+        "source": "chapter1 · paragraph 10"
+      }
+    },
+    "mother": {
+      "id": "mother",
+      "category": "Backstories",
+      "title": "Their mother's jewels",
+      "scope": "character",
+      "evidence": {
+        "text": "“Dorothea, dear, if you don't mind—if you are not very busy—suppose we looked at mamma's jewels to-day, and divided them? It is exactly six months to-day since uncle gave them to you, and you have not looked at them yet.”",
+        "source": "chapter1 · q00004"
+      }
+    },
+    "jewels": {
+      "id": "jewels",
+      "category": "Story events",
+      "title": "The jewel-box is opened",
+      "scope": "character",
+      "evidence": {
+        "text": "The casket was soon open before them, and the various jewels spread out, making a bright parterre on the table.",
+        "source": "chapter1 · paragraph 20"
+      }
+    },
+    "emeralds": {
+      "id": "emeralds",
+      "category": "Story events",
+      "title": "The emerald ring and bracelet",
+      "scope": "character",
+      "evidence": {
+        "text": "“Yes! I will keep these—this ring and bracelet,”",
+        "source": "chapter1 · q00035"
+      }
+    },
+    "sisters": {
+      "id": "sisters",
+      "category": "Relationships",
+      "title": "The Brooke sisters",
+      "scope": "character",
+      "evidence": {
+        "text": "“Souls have complexions too: what will suit one will not suit another.”",
+        "source": "chapter1 · q00022"
+      }
+    },
+    "reconcile": {
+      "id": "reconcile",
+      "category": "Story events",
+      "title": "The sisters reconcile",
+      "scope": "character",
+      "evidence": {
+        "text": "As Celia bent over the paper, Dorothea put her cheek against her sister's arm caressingly.",
+        "source": "chapter1 · paragraph 49"
+      }
+    },
+    "d-reflection": {
+      "id": "d-reflection",
+      "category": "Perspectives",
+      "title": "Dorothea's reflection",
+      "scope": "character",
+      "evidence": {
+        "text": "Dorothea too was unhappy, as she went on with her plan-drawing, questioning the purity of her own feeling and speech in the scene which had ended with that little explosion.",
+        "source": "chapter1 · paragraph 44"
+      }
+    },
+    "c-reflection": {
+      "id": "c-reflection",
+      "category": "Perspectives",
+      "title": "Celia's private opinion",
+      "scope": "character",
+      "evidence": {
+        "text": "“that the wearing of a necklace will not interfere with my prayers. And I do not see that I should be bound by Dorothea's opinions now we are going into society, though of course she herself ought to be bound by them. But Dorothea is not always consistent.”",
+        "source": "chapter1 · q00043"
+      }
+    },
+    "cromwell": {
+      "id": "cromwell",
+      "category": "History",
+      "title": "Cromwell · historical reference",
+      "scope": "narrator",
+      "evidence": {
+        "text": "and there was even an ancestor discernible as a Puritan gentleman who served under Cromwell, but afterwards conformed, and managed to come out of all political troubles as the proprietor of a respectable family estate.",
+        "source": "chapter1 · paragraph 1"
+      }
+    },
+    "ancestor": {
+      "id": "ancestor",
+      "category": "Backstories",
+      "title": "The Brooke family ancestry",
+      "scope": "narrator",
+      "evidence": {
+        "text": "The pride of being ladies had something to do with it: the Brooke connections, though not exactly aristocratic, were unquestionably “good:” if you inquired backward for a generation or two, you would not find any yard-measuring or parcel-tying forefathers—anything lower than an admiral or a clergyman; and there was even an ancestor discernible as a Puritan gentleman who served under Cromwell, but afterwards conformed, and managed to come out of all political troubles as the proprietor of a respectable family estate.",
+        "source": "chapter1 · paragraph 1"
+      }
+    },
+    "schooling": {
+      "id": "schooling",
+      "category": "Backstories",
+      "title": "The sisters' childhood education",
+      "scope": "narrator",
+      "evidence": {
+        "text": "With all this, she, the elder of the sisters, was not yet twenty, and they had both been educated, since they were about twelve years old and had lost their parents, on plans at once narrow and promiscuous, first in an English family and afterwards in a Swiss family at Lausanne, their bachelor uncle and guardian trying in this way to remedy the disadvantages of their orphaned condition.",
+        "source": "chapter1 · paragraph 1"
+      }
+    },
+    "lausanne": {
+      "id": "lausanne",
+      "category": "Places",
+      "title": "Lausanne · real place",
+      "scope": "narrator",
+      "evidence": {
+        "text": "With all this, she, the elder of the sisters, was not yet twenty, and they had both been educated, since they were about twelve years old and had lost their parents, on plans at once narrow and promiscuous, first in an English family and afterwards in a Swiss family at Lausanne, their bachelor uncle and guardian trying in this way to remedy the disadvantages of their orphaned condition.",
+        "source": "chapter1 · paragraph 1"
+      }
+    },
+    "catholic": {
+      "id": "catholic",
+      "category": "History",
+      "title": "Mr. Peel and the Catholic question · historical reference",
+      "scope": "narrator",
+      "evidence": {
+        "text": "She was regarded as an heiress; for not only had the sisters seven hundred a-year each from their parents, but if Dorothea married and had a son, that son would inherit Mr. Brooke's estate, presumably worth about three thousand a-year—a rental which seemed wealth to provincial families, still discussing Mr. Peel's late conduct on the Catholic question, innocent of future gold-fields, and of that gorgeous plutocracy which has so nobly exalted the necessities of genteel life.",
+        "source": "chapter1 · paragraph 3"
+      }
+    },
+    "income": {
+      "id": "income",
+      "category": "Backstories",
+      "title": "The Brooke family inheritance",
+      "scope": "narrator",
+      "evidence": {
+        "text": "She was regarded as an heiress; for not only had the sisters seven hundred a-year each from their parents, but if Dorothea married and had a son, that son would inherit Mr. Brooke's estate, presumably worth about three thousand a-year—a rental which seemed wealth to provincial families, still discussing Mr. Peel's late conduct on the Catholic question, innocent of future gold-fields, and of that gorgeous plutocracy which has so nobly exalted the necessities of genteel life.",
+        "source": "chapter1 · paragraph 3"
+      }
+    }
+  },
+  "corrections": {
+    "q00019": "spk-dorothea-brooke",
+    "q00034": "spk-celia-brooke"
+  }
+}

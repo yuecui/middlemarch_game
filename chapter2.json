@@ -1,0 +1,1701 @@
+{
+  "chapter": 2,
+  "scenes": [
+    {
+      "id": "dinner",
+      "chapter": 2,
+      "area": "dining",
+      "trigger": "dinner",
+      "beats": [
+        {
+          "id": "q00047",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "Sir Humphry Davy?”",
+          "source": "chapter2 · q00047",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-dinner-context",
+          "kind": "narration",
+          "speaker": null,
+          "text": "said Mr. Brooke, over the soup, in his easy smiling way, taking up Sir James Chettam's remark that he was studying Davy's Agricultural Chemistry.",
+          "source": "chapter2 · paragraph 1",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-dinner",
+            "uncle"
+          ]
+        },
+        {
+          "id": "q00048",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“Well, now, Sir Humphry Davy; I dined with him years ago at Cartwright's, and Wordsworth was there too—the poet Wordsworth, you know. Now there was something singular. I was at Cambridge when Wordsworth was there, and I never met him—and I dined with him twenty years afterwards at Cartwright's. There's an oddity in things, now. But Davy was there: he was a poet too. Or, as I may say, Wordsworth was poet one, and Davy was poet two. That was true in every sense, you know.”",
+          "source": "chapter2 · q00048",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-davy",
+            "c2-wordsworth",
+            "c2-cambridge",
+            "c2-brooke-travels"
+          ],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-d-initial",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "Dorothea felt a little more uneasy than usual. In the beginning of dinner, the party being small and the room still, these motes from the mass of a magistrate's mind fell too noticeably. She wondered how a man like Mr. Casaubon would support such triviality. His manners, she thought, were very dignified; the set of his iron-gray hair and his deep eye-sockets made him resemble the portrait of Locke. He had the spare form and the pale complexion which became a student; as different as possible from the blooming Englishman of the red-whiskered type represented by Sir James Chettam.",
+          "source": "chapter2 · paragraph 2",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00049",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“I am reading the Agricultural Chemistry,”",
+          "source": "chapter2 · q00049",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00050",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“because I am going to take one of the farms into my own hands, and see if something cannot be done in setting a good pattern of farming among my tenants. Do you approve of that, Miss Brooke?”",
+          "source": "chapter2 · q00050",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-james",
+            "c2-farming"
+          ],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00051",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“A great mistake, Chettam,”",
+          "source": "chapter2 · q00051",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00052",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“going into electrifying your land and that kind of thing, and making a parlor of your cow-house. It won't do. I went into science a great deal myself at one time; but I saw it would not do. It leads to everything; you can let nothing alone. No, no—see that your tenants don't sell their straw, and that kind of thing; and give them draining-tiles, you know. But your fancy farming will not do—the most expensive sort of whistle you can buy: you may as well keep a pack of hounds.”",
+          "source": "chapter2 · q00052",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00053",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Surely,”",
+          "source": "chapter2 · q00053",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00054",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“it is better to spend money in finding out how men can make the most of the land which supports them all, than in keeping dogs and horses only to gallop over it. It is not a sin to make yourself poor in performing experiments for the good of all.”",
+          "source": "chapter2 · q00054",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-d-brother",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "She spoke with more energy than is expected of so young a lady, but Sir James had appealed to her. He was accustomed to do so, and she had often thought that she could urge him to many good actions when he was her brother-in-law.",
+          "source": "chapter2 · paragraph 6",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "c2-observed",
+          "kind": "narration",
+          "speaker": null,
+          "text": "Mr. Casaubon turned his eyes very markedly on Dorothea while she was speaking, and seemed to observe her newly.",
+          "source": "chapter2 · paragraph 7",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00055",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“Young ladies don't understand political economy, you know,”",
+          "source": "chapter2 · q00055",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00056",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“I remember when we were all reading Adam Smith. There is a book, now. I took in all the new ideas at one time—human perfectibility, now. But some say, history moves in circles; and that may be very well argued; I have argued it myself. The fact is, human reason may carry you a little too far—over the hedge, in fact. It carried me a good way at one time; but I saw it would not do. I pulled up; I pulled up in time. But not too hard. I have always been in favor of a little theory: we must have Thought; else we shall be landed back in the dark ages. But talking of books, there is Southey's ‘Peninsular War.' I am reading that of a morning. You know Southey?”",
+          "source": "chapter2 · q00056",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-smith",
+            "c2-war"
+          ],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00057",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“No,”",
+          "source": "chapter2 · q00057",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00058",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“I have little leisure for such literature just now. I have been using up my eyesight on old characters lately; the fact is, I want a reader for my evenings; but I am fastidious in voices, and I cannot endure listening to an imperfect reader. It is a misfortune, in some senses: I feed too much on the inward sources; I live too much with the dead. My mind is something like the ghost of an ancient, wandering about the world and trying mentally to construct it as it used to be, in spite of ruin and confusing changes. But I find it necessary to use the utmost caution about my eyesight.”",
+          "source": "chapter2 · q00058",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-casaubon",
+            "c2-research"
+          ],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-admiration",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "Dorothea said to herself that Mr. Casaubon was the most interesting man she had ever seen, not excepting even Monsieur Liret, the Vaudois clergyman who had given conferences on the history of the Waldenses. To reconstruct a past world, doubtless with a view to the highest purposes of truth—what a work to be in any way present at, to assist in, though only as a lamp-holder! This elevating thought lifted her above her annoyance at being twitted with her ignorance of political economy, that never-explained science which was thrust as an extinguisher over all her lights.",
+          "source": "chapter2 · paragraph 10",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [
+            "c2-d-admiration",
+            "c2-waldenses"
+          ]
+        },
+        {
+          "id": "q00059",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“But you are fond of riding, Miss Brooke,”",
+          "source": "chapter2 · q00059",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00060",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“I should have thought you would enter a little into the pleasures of hunting. I wish you would let me send over a chestnut horse for you to try. It has been trained for a lady. I saw you on Saturday cantering over the hill on a nag not worthy of you. My groom shall bring Corydon for you every day, if you will only mention the time.”",
+          "source": "chapter2 · q00060",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-horse"
+          ],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00061",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Thank you, you are very good. I mean to give up riding. I shall not ride any more,”",
+          "source": "chapter2 · q00061",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-d-riding",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "said Dorothea, urged to this brusque resolution by a little annoyance that Sir James would be soliciting her attention when she wanted to give it all to Mr. Casaubon.",
+          "source": "chapter2 · paragraph 12",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00062",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“No, that is too hard,”",
+          "source": "chapter2 · q00062",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": true
+          }
+        },
+        {
+          "id": "q00063",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Your sister is given to self-mortification, is she not?”",
+          "source": "chapter2 · q00063",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": true
+          }
+        },
+        {
+          "id": "q00064",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“I think she is,”",
+          "source": "chapter2 · q00064",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00065",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“She likes giving up.”",
+          "source": "chapter2 · q00065",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "same-paragraph",
+            "cert": "0.91",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-c-dinner",
+          "kind": "thought",
+          "speaker": "spk-celia-brooke",
+          "text": "feeling afraid lest she should say something that would not please her sister, and blushing as prettily as possible above her necklace.",
+          "source": "chapter2 · paragraph 14",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00066",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“If that were true, Celia, my giving-up would be self-indulgence, not self-mortification. But there may be good reasons for choosing not to do what is very agreeable,”",
+          "source": "chapter2 · q00066",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00067",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Exactly,”",
+          "source": "chapter2 · q00067",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00068",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“You give up from some high, generous motive.”",
+          "source": "chapter2 · q00068",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00069",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“No, indeed, not exactly. I did not say that of myself,”",
+          "source": "chapter2 · q00069",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-d-annoyance",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "At this moment she felt angry with the perverse Sir James. Why did he not pay attention to Celia, and leave her to listen to Mr. Casaubon?",
+          "source": "chapter2 · paragraph 18",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00070",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“I made a great study of theology at one time,”",
+          "source": "chapter2 · q00070",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00071",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“I know something of all schools. I knew Wilberforce in his best days. Do you know Wilberforce?”",
+          "source": "chapter2 · q00071",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-wilberforce"
+          ],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00072",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“No.”",
+          "source": "chapter2 · q00072",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00073",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“Well, Wilberforce was perhaps not enough of a thinker; but if I went into Parliament, as I have been asked to do, I should sit on the independent bench, as Wilberforce did, and work at philanthropy.”",
+          "source": "chapter2 · q00073",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00074",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“Yes,”",
+          "source": "chapter2 · q00074",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00075",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“but I have documents. I began a long while ago to collect documents. They want arranging, but when a question has struck me, I have written to somebody and got an answer. I have documents at my back. But now, how do you arrange your documents?”",
+          "source": "chapter2 · q00075",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-documents"
+          ],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00076",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“In pigeon-holes partly,”",
+          "source": "chapter2 · q00076",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00077",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“Ah, pigeon-holes will not do. I have tried pigeon-holes, but everything gets mixed in pigeon-holes: I never know whether a paper is in A or Z.”",
+          "source": "chapter2 · q00077",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00078",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“I wish you would let me sort your papers for you, uncle,”",
+          "source": "chapter2 · q00078",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00079",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“I would letter them all, and then make a list of subjects under each letter.”",
+          "source": "chapter2 · q00079",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-secretary"
+          ],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00080",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“You have an excellent secretary at hand, you perceive.”",
+          "source": "chapter2 · q00080",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00081",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“No, no,”",
+          "source": "chapter2 · q00081",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00082",
+          "kind": "dialogue",
+          "speaker": "spk-arthur-brooke",
+          "text": "“I cannot let young ladies meddle with my documents. Young ladies are too flighty.”",
+          "source": "chapter2 · q00082",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-arthur-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-d-hurt",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "Dorothea felt hurt. Mr. Casaubon would think that her uncle had some special reason for delivering this opinion, whereas the remark lay in his mind as lightly as the broken wing of an insect among all the other fragments there, and a chance current had sent it alighting on her.",
+          "source": "chapter2 · paragraph 29",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        }
+      ]
+    },
+    {
+      "id": "drawing",
+      "chapter": 2,
+      "area": "drawing",
+      "trigger": "sister",
+      "beats": [
+        {
+          "id": "c2-drawing-intro",
+          "kind": "narration",
+          "speaker": null,
+          "text": "When the two girls were in the drawing-room alone, Celia said—",
+          "source": "chapter2 · paragraph 30",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00083",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“How very ugly Mr. Casaubon is!”",
+          "source": "chapter2 · q00083",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00084",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Celia! He is one of the most distinguished-looking men I ever saw. He is remarkably like the portrait of Locke. He has the same deep eye-sockets.”",
+          "source": "chapter2 · q00084",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-locke"
+          ],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00085",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Had Locke those two white moles with hairs on them?”",
+          "source": "chapter2 · q00085",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00086",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Oh, I dare say! when people of a certain sort looked at him,”",
+          "source": "chapter2 · q00086",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00087",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Mr. Casaubon is so sallow.”",
+          "source": "chapter2 · q00087",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00088",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“All the better. I suppose you admire a man with the complexion of a cochon de lait.”",
+          "source": "chapter2 · q00088",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00089",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Dodo!”",
+          "source": "chapter2 · q00089",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00090",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“I never heard you make such a comparison before.”",
+          "source": "chapter2 · q00090",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00091",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Why should I make it before the occasion came? It is a good comparison: the match is perfect.”",
+          "source": "chapter2 · q00091",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00092",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“I wonder you show temper, Dorothea.”",
+          "source": "chapter2 · q00092",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00093",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“It is so painful in you, Celia, that you will look at human beings as if they were merely animals with a toilet, and never see the great soul in a man's face.”",
+          "source": "chapter2 · q00093",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00094",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“Has Mr. Casaubon a great soul?”",
+          "source": "chapter2 · q00094",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00095",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Yes, I believe he has,”",
+          "source": "chapter2 · q00095",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00096",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Everything I see in him corresponds to his pamphlet on Biblical Cosmology.”",
+          "source": "chapter2 · q00096",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-pamphlet"
+          ],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00097",
+          "kind": "dialogue",
+          "speaker": "spk-celia-brooke",
+          "text": "“He talks very little,”",
+          "source": "chapter2 · q00097",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-celia-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00098",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“There is no one for him to talk to.”",
+          "source": "chapter2 · q00098",
+          "visibleTo": [
+            "spk-dorothea-brooke",
+            "spk-celia-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-celia-private",
+          "kind": "thought",
+          "speaker": "spk-celia-brooke",
+          "text": "Celia thought privately, “Dorothea quite despises Sir James Chettam; I believe she would not accept him.” Celia felt that this was a pity. She had never been deceived as to the object of the baronet's interest. Sometimes, indeed, she had reflected that Dodo would perhaps not make a husband happy who had not her way of looking at things; and stifled in the depths of her heart was the feeling that her sister was too religious for family comfort. Notions and scruples were like spilt needles, making one afraid of treading, or sitting down, or even eating.",
+          "source": "chapter2 · paragraph 46",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-c-private"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "chapter": 2,
+      "area": "tea",
+      "trigger": "tea",
+      "beats": [
+        {
+          "id": "c2-tea-intro",
+          "kind": "narration",
+          "speaker": null,
+          "text": "When Miss Brooke was at the tea-table, Sir James came to sit down by her,",
+          "source": "chapter2 · paragraph 47",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00101",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Let me hope that you will rescind that resolution about the horse, Miss Brooke,”",
+          "source": "chapter2 · q00101",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00102",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“I assure you, riding is the most healthy of exercises.”",
+          "source": "chapter2 · q00102",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00103",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“I am aware of it,”",
+          "source": "chapter2 · q00103",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00104",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“I think it would do Celia good—if she would take to it.”",
+          "source": "chapter2 · q00104",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00105",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“But you are such a perfect horsewoman.”",
+          "source": "chapter2 · q00105",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00106",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“Excuse me; I have had very little practice, and I should be easily thrown.”",
+          "source": "chapter2 · q00106",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00107",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Then that is a reason for more practice. Every lady ought to be a perfect horsewoman, that she may accompany her husband.”",
+          "source": "chapter2 · q00107",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00108",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“You see how widely we differ, Sir James. I have made up my mind that I ought not to be a perfect horsewoman, and so I should never correspond to your pattern of a lady.”",
+          "source": "chapter2 · q00108",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00109",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“I should like to know your reasons for this cruel resolution. It is not possible that you should think horsemanship wrong.”",
+          "source": "chapter2 · q00109",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00110",
+          "kind": "dialogue",
+          "speaker": "spk-dorothea-brooke",
+          "text": "“It is quite possible that I should think it wrong for me.”",
+          "source": "chapter2 · q00110",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-dorothea-brooke",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00111",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Oh, why?”",
+          "source": "chapter2 · q00111",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-casaubon-arrives",
+          "kind": "narration",
+          "speaker": null,
+          "text": "Mr. Casaubon had come up to the table, teacup in hand, and was listening.",
+          "source": "chapter2 · paragraph 57",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": []
+        },
+        {
+          "id": "q00112",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“We must not inquire too curiously into motives,”",
+          "source": "chapter2 · q00112",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00113",
+          "kind": "dialogue",
+          "speaker": "spk-edward-casaubon",
+          "text": "“Miss Brooke knows that they are apt to become feeble in the utterance: the aroma is mixed with the grosser air. We must keep the germinating grain away from the light.”",
+          "source": "chapter2 · q00113",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [
+            "c2-tea"
+          ],
+          "annotation": {
+            "originalWho": "spk-edward-casaubon",
+            "source": "manual-editor",
+            "cert": null,
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-tea-thought",
+          "kind": "thought",
+          "speaker": "spk-dorothea-brooke",
+          "text": "Dorothea colored with pleasure, and looked up gratefully to the speaker. Here was a man who could understand the higher inward life, and with whom there could be some spiritual communion; nay, who could illuminate principle with the widest knowledge: a man whose learning almost amounted to a proof of whatever he believed!",
+          "source": "chapter2 · paragraph 59",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [
+            "c2-d-tea"
+          ]
+        },
+        {
+          "id": "q00114",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Certainly,”",
+          "source": "chapter2 · q00114",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "after-verb-name",
+            "cert": "0.98",
+            "corrected": false
+          }
+        },
+        {
+          "id": "q00115",
+          "kind": "dialogue",
+          "speaker": "spk-james-chettam",
+          "text": "“Miss Brooke shall not be urged to tell reasons she would rather be silent upon. I am sure her reasons would do her honor.”",
+          "source": "chapter2 · q00115",
+          "visibleTo": [
+            "spk-dorothea-brooke"
+          ],
+          "unlock": [],
+          "annotation": {
+            "originalWho": "spk-james-chettam",
+            "source": "before-verb-name",
+            "cert": "0.94",
+            "corrected": false
+          }
+        },
+        {
+          "id": "c2-celia-tea",
+          "kind": "narration",
+          "speaker": null,
+          "text": "However, since Miss Brooke had become engaged in a conversation with Mr. Casaubon about the Vaudois clergy, Sir James betook himself to Celia, and talked to her about her sister; spoke of a house in town, and asked whether Miss Brooke disliked London.",
+          "source": "chapter2 · paragraph 63",
+          "visibleTo": [
+            "spk-celia-brooke"
+          ],
+          "unlock": [
+            "c2-london"
+          ]
+        }
+      ]
+    }
+  ],
+  "archive": [
+    {
+      "id": "c2-james-motives",
+      "kind": "narration",
+      "speaker": null,
+      "text": "He was not in the least jealous of the interest with which Dorothea had looked up at Mr. Casaubon: it never occurred to him that a girl to whom he was meditating an offer of marriage could care for a dried bookworm towards fifty, except, indeed, in a religious sort of way, as for a clergyman of some distinction.",
+      "source": "chapter2 · paragraph 62",
+      "visibleTo": [],
+      "unlock": [
+        "c2-james-motives"
+      ]
+    }
+  ],
+  "collection": {
+    "c2-davy": {
+      "id": "c2-davy",
+      "category": "History",
+      "title": "Sir Humphry Davy · historical person",
+      "scope": "character",
+      "evidence": {
+        "text": "“Well, now, Sir Humphry Davy; I dined with him years ago at Cartwright's, and Wordsworth was there too—the poet Wordsworth, you know. Now there was something singular. I was at Cambridge when Wordsworth was there, and I never met him—and I dined with him twenty years afterwards at Cartwright's. There's an oddity in things, now. But Davy was there: he was a poet too. Or, as I may say, Wordsworth was poet one, and Davy was poet two. That was true in every sense, you know.”",
+        "source": "chapter2 · q00048"
+      }
+    },
+    "c2-wordsworth": {
+      "id": "c2-wordsworth",
+      "category": "History",
+      "title": "William Wordsworth · historical person",
+      "scope": "character",
+      "evidence": {
+        "text": "“Well, now, Sir Humphry Davy; I dined with him years ago at Cartwright's, and Wordsworth was there too—the poet Wordsworth, you know. Now there was something singular. I was at Cambridge when Wordsworth was there, and I never met him—and I dined with him twenty years afterwards at Cartwright's. There's an oddity in things, now. But Davy was there: he was a poet too. Or, as I may say, Wordsworth was poet one, and Davy was poet two. That was true in every sense, you know.”",
+        "source": "chapter2 · q00048"
+      }
+    },
+    "c2-cambridge": {
+      "id": "c2-cambridge",
+      "category": "Places",
+      "title": "Cambridge · real place, mentioned",
+      "scope": "character",
+      "evidence": {
+        "text": "“Well, now, Sir Humphry Davy; I dined with him years ago at Cartwright's, and Wordsworth was there too—the poet Wordsworth, you know. Now there was something singular. I was at Cambridge when Wordsworth was there, and I never met him—and I dined with him twenty years afterwards at Cartwright's. There's an oddity in things, now. But Davy was there: he was a poet too. Or, as I may say, Wordsworth was poet one, and Davy was poet two. That was true in every sense, you know.”",
+        "source": "chapter2 · q00048"
+      }
+    },
+    "c2-brooke-travels": {
+      "id": "c2-brooke-travels",
+      "category": "Backstories",
+      "title": "Mr. Brooke’s Cambridge recollection",
+      "scope": "character",
+      "evidence": {
+        "text": "“Well, now, Sir Humphry Davy; I dined with him years ago at Cartwright's, and Wordsworth was there too—the poet Wordsworth, you know. Now there was something singular. I was at Cambridge when Wordsworth was there, and I never met him—and I dined with him twenty years afterwards at Cartwright's. There's an oddity in things, now. But Davy was there: he was a poet too. Or, as I may say, Wordsworth was poet one, and Davy was poet two. That was true in every sense, you know.”",
+        "source": "chapter2 · q00048"
+      }
+    },
+    "c2-james": {
+      "id": "c2-james",
+      "category": "Characters",
+      "title": "Sir James Chettam · met",
+      "scope": "character",
+      "evidence": {
+        "text": "“because I am going to take one of the farms into my own hands, and see if something cannot be done in setting a good pattern of farming among my tenants. Do you approve of that, Miss Brooke?”",
+        "source": "chapter2 · q00050"
+      }
+    },
+    "c2-farming": {
+      "id": "c2-farming",
+      "category": "Story events",
+      "title": "Agricultural improvement",
+      "scope": "character",
+      "evidence": {
+        "text": "“because I am going to take one of the farms into my own hands, and see if something cannot be done in setting a good pattern of farming among my tenants. Do you approve of that, Miss Brooke?”",
+        "source": "chapter2 · q00050"
+      }
+    },
+    "c2-smith": {
+      "id": "c2-smith",
+      "category": "History",
+      "title": "Adam Smith · historical person",
+      "scope": "character",
+      "evidence": {
+        "text": "“I remember when we were all reading Adam Smith. There is a book, now. I took in all the new ideas at one time—human perfectibility, now. But some say, history moves in circles; and that may be very well argued; I have argued it myself. The fact is, human reason may carry you a little too far—over the hedge, in fact. It carried me a good way at one time; but I saw it would not do. I pulled up; I pulled up in time. But not too hard. I have always been in favor of a little theory: we must have Thought; else we shall be landed back in the dark ages. But talking of books, there is Southey's ‘Peninsular War.' I am reading that of a morning. You know Southey?”",
+        "source": "chapter2 · q00056"
+      }
+    },
+    "c2-war": {
+      "id": "c2-war",
+      "category": "History",
+      "title": "The Peninsular War · literary reference",
+      "scope": "character",
+      "evidence": {
+        "text": "“I remember when we were all reading Adam Smith. There is a book, now. I took in all the new ideas at one time—human perfectibility, now. But some say, history moves in circles; and that may be very well argued; I have argued it myself. The fact is, human reason may carry you a little too far—over the hedge, in fact. It carried me a good way at one time; but I saw it would not do. I pulled up; I pulled up in time. But not too hard. I have always been in favor of a little theory: we must have Thought; else we shall be landed back in the dark ages. But talking of books, there is Southey's ‘Peninsular War.' I am reading that of a morning. You know Southey?”",
+        "source": "chapter2 · q00056"
+      }
+    },
+    "c2-casaubon": {
+      "id": "c2-casaubon",
+      "category": "Characters",
+      "title": "Edward Casaubon · met",
+      "scope": "character",
+      "evidence": {
+        "text": "“I have little leisure for such literature just now. I have been using up my eyesight on old characters lately; the fact is, I want a reader for my evenings; but I am fastidious in voices, and I cannot endure listening to an imperfect reader. It is a misfortune, in some senses: I feed too much on the inward sources; I live too much with the dead. My mind is something like the ghost of an ancient, wandering about the world and trying mentally to construct it as it used to be, in spite of ruin and confusing changes. But I find it necessary to use the utmost caution about my eyesight.”",
+        "source": "chapter2 · q00058"
+      }
+    },
+    "c2-research": {
+      "id": "c2-research",
+      "category": "Backstories",
+      "title": "Casaubon’s scholarly work",
+      "scope": "character",
+      "evidence": {
+        "text": "“I have little leisure for such literature just now. I have been using up my eyesight on old characters lately; the fact is, I want a reader for my evenings; but I am fastidious in voices, and I cannot endure listening to an imperfect reader. It is a misfortune, in some senses: I feed too much on the inward sources; I live too much with the dead. My mind is something like the ghost of an ancient, wandering about the world and trying mentally to construct it as it used to be, in spite of ruin and confusing changes. But I find it necessary to use the utmost caution about my eyesight.”",
+        "source": "chapter2 · q00058"
+      }
+    },
+    "c2-horse": {
+      "id": "c2-horse",
+      "category": "Story events",
+      "title": "The offer of a horse",
+      "scope": "character",
+      "evidence": {
+        "text": "“I should have thought you would enter a little into the pleasures of hunting. I wish you would let me send over a chestnut horse for you to try. It has been trained for a lady. I saw you on Saturday cantering over the hill on a nag not worthy of you. My groom shall bring Corydon for you every day, if you will only mention the time.”",
+        "source": "chapter2 · q00060"
+      }
+    },
+    "c2-wilberforce": {
+      "id": "c2-wilberforce",
+      "category": "History",
+      "title": "William Wilberforce · historical person",
+      "scope": "character",
+      "evidence": {
+        "text": "“I know something of all schools. I knew Wilberforce in his best days. Do you know Wilberforce?”",
+        "source": "chapter2 · q00071"
+      }
+    },
+    "c2-documents": {
+      "id": "c2-documents",
+      "category": "Backstories",
+      "title": "Mr. Brooke’s collection of documents",
+      "scope": "character",
+      "evidence": {
+        "text": "“but I have documents. I began a long while ago to collect documents. They want arranging, but when a question has struck me, I have written to somebody and got an answer. I have documents at my back. But now, how do you arrange your documents?”",
+        "source": "chapter2 · q00075"
+      }
+    },
+    "c2-secretary": {
+      "id": "c2-secretary",
+      "category": "Story events",
+      "title": "Dorothea offers to sort the papers",
+      "scope": "character",
+      "evidence": {
+        "text": "“I would letter them all, and then make a list of subjects under each letter.”",
+        "source": "chapter2 · q00079"
+      }
+    },
+    "c2-locke": {
+      "id": "c2-locke",
+      "category": "History",
+      "title": "John Locke · historical person",
+      "scope": "character",
+      "evidence": {
+        "text": "“Celia! He is one of the most distinguished-looking men I ever saw. He is remarkably like the portrait of Locke. He has the same deep eye-sockets.”",
+        "source": "chapter2 · q00084"
+      }
+    },
+    "c2-pamphlet": {
+      "id": "c2-pamphlet",
+      "category": "Backstories",
+      "title": "Biblical Cosmology",
+      "scope": "character",
+      "evidence": {
+        "text": "“Everything I see in him corresponds to his pamphlet on Biblical Cosmology.”",
+        "source": "chapter2 · q00096"
+      }
+    },
+    "c2-tea": {
+      "id": "c2-tea",
+      "category": "Relationships",
+      "title": "Casaubon intervenes in the conversation",
+      "scope": "character",
+      "evidence": {
+        "text": "“Miss Brooke knows that they are apt to become feeble in the utterance: the aroma is mixed with the grosser air. We must keep the germinating grain away from the light.”",
+        "source": "chapter2 · q00113"
+      }
+    },
+    "c2-d-admiration": {
+      "id": "c2-d-admiration",
+      "category": "Perspectives",
+      "title": "Dorothea’s first impression of Casaubon",
+      "scope": "character",
+      "evidence": {
+        "text": "Dorothea said to herself that Mr. Casaubon was the most interesting man she had ever seen, not excepting even Monsieur Liret, the Vaudois clergyman who had given conferences on the history of the Waldenses. To reconstruct a past world, doubtless with a view to the highest purposes of truth—what a work to be in any way present at, to assist in, though only as a lamp-holder! This elevating thought lifted her above her annoyance at being twitted with her ignorance of political economy, that never-explained science which was thrust as an extinguisher over all her lights.",
+        "source": "chapter2 · paragraph 10"
+      }
+    },
+    "c2-waldenses": {
+      "id": "c2-waldenses",
+      "category": "History",
+      "title": "The Waldenses · religious history reference",
+      "scope": "character",
+      "evidence": {
+        "text": "Dorothea said to herself that Mr. Casaubon was the most interesting man she had ever seen, not excepting even Monsieur Liret, the Vaudois clergyman who had given conferences on the history of the Waldenses. To reconstruct a past world, doubtless with a view to the highest purposes of truth—what a work to be in any way present at, to assist in, though only as a lamp-holder! This elevating thought lifted her above her annoyance at being twitted with her ignorance of political economy, that never-explained science which was thrust as an extinguisher over all her lights.",
+        "source": "chapter2 · paragraph 10"
+      }
+    },
+    "c2-c-private": {
+      "id": "c2-c-private",
+      "category": "Perspectives",
+      "title": "Celia’s private assessment",
+      "scope": "character",
+      "evidence": {
+        "text": "Celia thought privately, “Dorothea quite despises Sir James Chettam; I believe she would not accept him.” Celia felt that this was a pity. She had never been deceived as to the object of the baronet's interest. Sometimes, indeed, she had reflected that Dodo would perhaps not make a husband happy who had not her way of looking at things; and stifled in the depths of her heart was the feeling that her sister was too religious for family comfort. Notions and scruples were like spilt needles, making one afraid of treading, or sitting down, or even eating.",
+        "source": "chapter2 · paragraph 46"
+      }
+    },
+    "c2-d-tea": {
+      "id": "c2-d-tea",
+      "category": "Perspectives",
+      "title": "Dorothea’s response at the tea-table",
+      "scope": "character",
+      "evidence": {
+        "text": "Dorothea colored with pleasure, and looked up gratefully to the speaker. Here was a man who could understand the higher inward life, and with whom there could be some spiritual communion; nay, who could illuminate principle with the widest knowledge: a man whose learning almost amounted to a proof of whatever he believed!",
+        "source": "chapter2 · paragraph 59"
+      }
+    },
+    "c2-london": {
+      "id": "c2-london",
+      "category": "Places",
+      "title": "London · real place, mentioned",
+      "scope": "character",
+      "evidence": {
+        "text": "However, since Miss Brooke had become engaged in a conversation with Mr. Casaubon about the Vaudois clergy, Sir James betook himself to Celia, and talked to her about her sister; spoke of a house in town, and asked whether Miss Brooke disliked London.",
+        "source": "chapter2 · paragraph 63"
+      }
+    },
+    "c2-dinner": {
+      "id": "c2-dinner",
+      "category": "Story events",
+      "title": "Dinner at Tipton Grange",
+      "scope": "character",
+      "evidence": {
+        "text": "said Mr. Brooke, over the soup, in his easy smiling way, taking up Sir James Chettam's remark that he was studying Davy's Agricultural Chemistry.",
+        "source": "chapter2 · paragraph 1"
+      }
+    },
+    "c2-james-motives": {
+      "id": "c2-james-motives",
+      "category": "Perspectives",
+      "title": "Sir James’s private expectations",
+      "scope": "narrator",
+      "evidence": {
+        "text": "He was not in the least jealous of the interest with which Dorothea had looked up at Mr. Casaubon: it never occurred to him that a girl to whom he was meditating an offer of marriage could care for a dried bookworm towards fifty, except, indeed, in a religious sort of way, as for a clergyman of some distinction.",
+        "source": "chapter2 · paragraph 62"
+      }
+    }
+  },
+  "corrections": {
+    "q00062": "spk-james-chettam",
+    "q00063": "spk-james-chettam"
+  },
+  "characters": [
+    {
+      "id": "spk-arthur-brooke",
+      "name": "Arthur Brooke"
+    },
+    {
+      "id": "spk-james-chettam",
+      "name": "James Chettam"
+    },
+    {
+      "id": "spk-edward-casaubon",
+      "name": "Edward Casaubon"
+    }
+  ]
+}

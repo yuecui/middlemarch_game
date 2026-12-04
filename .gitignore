@@ -1,0 +1,27 @@
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Working literary source files
+resolved_Middlemarch*.xml
+
+# Temporary files and archives
+*.zip
+*.tmp
